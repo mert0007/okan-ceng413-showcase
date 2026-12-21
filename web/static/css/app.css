@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "Red Hat Display";
+  src: local("Red Hat Display"), url("/static/fonts/RedHatDisplay.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Red Hat Text";
+  src: local("Red Hat Text"), url("/static/fonts/RedHatText.woff2") format("woff2");
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  font-family: "Red Hat Text", sans-serif;
+  background: #f4f6f9;
+  color: #111;
+}
+
+.hdr {
+  background: #0f243e;
+  color: #fff;
+}
+
+.hdr-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-family: "Red Hat Display", sans-serif;
+  font-weight: 700;
+}
+
+.seal {
+  width: 40px;
+  height: 40px;
+}
+
+.main-nav,
+.sec-nav {
+  display: flex;
+  gap: 14px;
+}
+
+.main-nav a,
+.sec-nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 1200px) {
+  .sec-nav {
+    display: none;
+  }
+}
+
+.faculty-strip {
+  background: #0b0d10;
+  color: #fff;
+  border-bottom: 3px solid #9e1b32;
+  padding: 8px 20px;
+  font-size: 13px;
+}
+
+.wrap {
+  max-width: 1040px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.pcb {
+  width: 100%;
+  height: auto;
+  margin-top: 16px;
+}
+
+.console {
+  margin-top: 20px;
+  background: #0b0d10;
+  color: #7ee787;
+  padding: 14px;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+.ftr {
+  margin-top: 48px;
+  padding: 20px;
+  text-align: center;
+  background: #0f243e;
+  color: #fff;
+  font-size: 13px;
+}
